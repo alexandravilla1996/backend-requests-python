@@ -8,6 +8,7 @@ Fecha: Enero 2026
 """
 # Importación de librerias
 from fastapi import FastAPI
+from app.routes import request_routes
 
 # Creación de instancia principal de la aplicación
 app = FastAPI(
