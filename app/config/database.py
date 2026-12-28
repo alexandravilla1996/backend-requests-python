@@ -22,3 +22,4 @@ SessionLocal = sessionmaker(
 
 # Base para que los modelos hereden
 Base = declarative_base()
+
